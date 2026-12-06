@@ -56,13 +56,13 @@ No additional dependencies or package installation are required.
 **1. Clone the repository:**
 
 ```bash
-git clone <YOUR-REPO-URL>
+git clone https://github.com/furkan-culha/profile-card-component
 ```
 
 **2. Navigate to the project folder:**
 
 ```bash
-cd Profile-Card
+cd profile-card-compnonent
 ```
 
 **3. Open the project:**
